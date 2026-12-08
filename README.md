@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This fork is archived. Development continues at **[AllenNeuralDynamics/device.stepperdriver](https://github.com/AllenNeuralDynamics/device.stepperdriver)**.
+
 ## Harp Stepper Driver
 A stepper motor controller device for four motors including individual quadrature encoders..
 
